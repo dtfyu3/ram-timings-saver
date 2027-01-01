@@ -44,10 +44,20 @@ Required Python packages (installed automatically by `start.bat`):
    - Set your preferred global hotkey (default: `Ctrl + Alt + A`).
    - Select or verify your timing utility window from the dropdown (click **Refresh List** if you opened ATC after opening Settings).
    - Toggle diff summary column / bold highlighting as desired.
-2. Open **AIDA64 Cache & Memory Benchmark** and run the test.
-3. Keep **ASRock Timing Configurator** (or another supported timing tool) open and unminimized.
-4. Press your hotkey (or click **Capture & Log Now** in the tray menu) — or click **Test Recognition** inside Settings to preview the parsed values without writing to Excel.
 
+<details>
+<img width="562" height="567" alt="image" src="https://github.com/user-attachments/assets/0f618a72-6e52-47e8-a482-4f6809a0a84f" />
+
+</details>
+
+3. Open **AIDA64 Cache & Memory Benchmark** and run the test.
+4. Keep **ASRock Timing Configurator** (or another supported timing tool) open and unminimized.
+5. Press your hotkey (or click **Capture & Log Now** in the tray menu) — or click **Test Recognition** inside Settings to preview the parsed values without writing to Excel.
+
+<details>
+  <img width="1774" height="183" alt="image" src="https://github.com/user-attachments/assets/1c98403c-65b9-4f0e-9a78-bebaaf5c5fdd" />
+
+</details>
 ## Files & Diagnostics
 
 - **Config & Logs:** Stored in `%APPDATA%\AidaToExcel\` (`settings.json` and `app.log`).
