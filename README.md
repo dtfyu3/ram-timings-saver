@@ -1,5 +1,3 @@
-# ram-timings-saver
-
 
 A lightweight Windows system-tray utility that captures **AIDA64 Cache & Memory Benchmark** results (`Read`, `Write`, `Copy`, `Latency`) along with **full RAM timings** (primary, secondary, tertiary, and RTL/IOL) via a global hotkey and logs them into an Excel (`.xlsx`) spreadsheet.
 
